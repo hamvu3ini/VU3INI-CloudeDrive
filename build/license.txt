@@ -1,0 +1,30 @@
+VU3INI CloudeDrive
+Copyright (c) 2026 Sasanka Boruah - VU3INI  <hamvu3ini@gmail.com>
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this
+software except in compliance with the License. You may obtain a copy of the License at
+https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed under the
+License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+either express or implied. See the License for the specific language governing permissions
+and limitations under the License.
+
+------------------------------------------------------------------------------------------
+THIRD-PARTY COMPONENTS (installed unmodified; full licence texts are in the "licenses"
+folder of the installation directory)
+------------------------------------------------------------------------------------------
+* 9drive - Copyright 2026 Zenhosta - Apache License 2.0 - github.com/zenhosta/9drive
+* MariaDB Server - GNU General Public License v2 - mariadb.org
+  (bundled as a separate, unmodified program; source available at mariadb.org)
+* rclone - MIT License - rclone.org
+* Node.js - MIT License - nodejs.org
+* Electron / Chromium - MIT and BSD-style licences - electronjs.org
+* 7-Zip (7za) - GNU LGPL - 7-zip.org
+* node-unrar-js - MIT (RAR decompression; unRAR licence restriction: the code may not be
+  used to re-create the RAR compression algorithm)
+* pdf-lib - MIT License
+* npm packages used by 9drive - see their own licences in resources\core
+
+Cloud provider names (Google Drive, OneDrive, Dropbox, Box, pCloud, MEGA, Yandex Disk) are
+trademarks of their owners. VU3INI CloudeDrive is not affiliated with or endorsed by them.

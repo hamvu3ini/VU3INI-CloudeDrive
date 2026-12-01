@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <title>VU3INI CloudeDrive</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; frame-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'self'">
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="css/shell.css">
+  <script src="js/theme-early.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="img/logo.png" alt="VU3INI logo" id="appLogo">
+      <div class="name">VU3INI CloudeDrive<small>All your clouds · one drive</small></div>
+    </div>
+    <nav class="nav" id="nav" aria-label="Main">
+      <button data-view="dashboard" data-tip="Dashboard: the 9drive web app — uploads, sharing, quota tracker, trash, activity log and settings.">DASH</button>
+      <button data-view="explorer" data-tip="Explorer: a Windows-style file manager for your whole CloudeDrive library and each connected cloud.">EXPL</button>
+      <button data-view="clouds" data-tip="Cloud accounts: connect OneDrive, Google Drive, Dropbox, Box, pCloud, MEGA, NAS and more, and see free space.">CLOUD</button>
+      <button data-view="tools" data-tip="Tools: find duplicate and similar files, merge folders, combine PDFs/images/text, extract archives.">TOOLS</button>
+      <button data-view="updates" data-tip="Updates & settings: update the 9drive engine and rclone connector, back up your database, startup options.">UPD</button>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-switch" id="themeToggle" role="switch" aria-checked="false" aria-label="Dark theme">
+        <span id="themeSun"></span><span class="track"><span class="knob"></span></span><span id="themeMoon"></span>
+      </button>
+      <span id="themeTip"></span>
+      <button class="icon-btn" id="helpBtn" aria-label="Help" data-tip="Help: searchable guide to every feature (F1).">?</button>
+      <button class="icon-btn" id="aboutBtn" aria-label="About" data-tip="About VU3INI CloudeDrive: version, licences and contact.">i</button>
+      <img src="img/badge.svg" alt="CloudeDrive" class="badge-logo" draggable="false">
+    </div>
+  </header>
+
+  <main>
+    <section class="view flex" id="view-dashboard"><iframe id="dashboardFrame" title="CloudeDrive dashboard"></iframe></section>
+    <section class="view" id="view-explorer"></section>
+    <section class="view" id="view-clouds"></section>
+    <section class="view" id="view-tools"></section>
+    <section class="view" id="view-updates"></section>
+  </main>
+
+  <footer class="appfooter">
+    <span class="credit">By Sasanka Boruah -VU3INI</span>
+    <span class="status">
+      <span id="footerJobs"></span>
+      <span id="footerStorage" class="muted"></span>
+      <span id="footerEngine"><span class="dot"></span>Engine</span>
+    </span>
+  </footer>
+
+  <div id="toasts" aria-live="polite"></div>
+  <script type="module" src="js/shell.js"></script>
+</body>
+</html>

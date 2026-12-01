@@ -1,0 +1,86 @@
+{
+  "name": "vu3ini-cloudedrive",
+  "productName": "VU3INI CloudeDrive",
+  "version": "1.0.1",
+  "description": "VU3INI CloudeDrive - combine Google Drive, OneDrive, Dropbox and more into one storage (built on 9drive)",
+  "main": "src/main/main.js",
+  "author": "Sasanka Boruah - VU3INI <hamvu3ini@gmail.com>",
+  "license": "Apache-2.0",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build:core": "node scripts/build-core.js",
+    "release": "node scripts/release.js"
+  },
+  "dependencies": {
+    "7zip-bin": "5.2.0",
+    "node-unrar-js": "2.0.2",
+    "pdf-lib": "1.17.1"
+  },
+  "devDependencies": {
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "in.vu3ini.cloudedrive",
+    "productName": "VU3INI CloudeDrive",
+    "copyright": "Copyright (c) 2026 Sasanka Boruah - VU3INI",
+    "directories": {
+      "output": "../dist/electron",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json",
+      "!**/*.map"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "node_modules/7zip-bin/win/**"
+    ],
+    "extraResources": [
+      {
+        "from": "../staging/runtime",
+        "to": "runtime"
+      },
+      {
+        "from": "../staging/core",
+        "to": "core"
+      },
+      {
+        "from": "../staging/licenses",
+        "to": "licenses"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "executableName": "VU3INI-CloudeDrive"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "VU3INI CloudeDrive",
+      "uninstallDisplayName": "VU3INI CloudeDrive",
+      "license": "build/license.txt",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "VU3INI-CloudeDrive-Setup-v${version}.${ext}"
+    }
+  }
+}
